@@ -149,3 +149,13 @@ date,item_id,item,source,category,temperature_c,wind_kmh
 2026-12-06,city:london,London,open-meteo,City estimate,9.2,5.0
 2026-12-06,city:madrid,Madrid,open-meteo,City estimate,3.3,3.1
 2026-12-06,city:paris,Paris,open-meteo,City estimate,5.2,3.6
+2026-12-07,airport:KDFW,Dallas/Fort Worth,noaa-metar,Airport observation,12.2,38.89
+2026-12-07,airport:KJFK,New York JFK,noaa-metar,Airport observation,11.1,27.78
+2026-12-07,airport:KLAX,Los Angeles International,noaa-metar,Airport observation,17.8,11.11
+2026-12-07,airport:KMCI,Kansas City International,noaa-metar,Airport observation,3.9,24.08
+2026-12-07,airport:KORD,Chicago O’Hare,noaa-metar,Airport observation,5.6,27.78
+2026-12-07,airport:KSEA,Seattle–Tacoma,noaa-metar,Airport observation,6.1,7.41
+2026-12-07,city:berlin,Berlin,open-meteo,City estimate,-0.4,4.4
+2026-12-07,city:london,London,open-meteo,City estimate,8.6,5.4
+2026-12-07,city:madrid,Madrid,open-meteo,City estimate,5.4,8.2
+2026-12-07,city:paris,Paris,open-meteo,City estimate,1.0,3.4
