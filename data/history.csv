@@ -409,3 +409,13 @@ date,item_id,item,source,category,temperature_c,wind_kmh
 2027-01-01,city:london,London,open-meteo,City estimate,3.7,11.2
 2027-01-01,city:madrid,Madrid,open-meteo,City estimate,3.8,6.1
 2027-01-01,city:paris,Paris,open-meteo,City estimate,5.1,13.6
+2027-01-02,airport:KDFW,Dallas/Fort Worth,noaa-metar,Airport observation,17.8,14.82
+2027-01-02,airport:KJFK,New York JFK,noaa-metar,Airport observation,2.2,5.56
+2027-01-02,airport:KLAX,Los Angeles International,noaa-metar,Airport observation,13.3,9.26
+2027-01-02,airport:KMCI,Kansas City International,noaa-metar,Airport observation,10.0,9.26
+2027-01-02,airport:KORD,Chicago O’Hare,noaa-metar,Airport observation,3.3,18.52
+2027-01-02,airport:KSEA,Seattle–Tacoma,noaa-metar,Airport observation,5.0,11.11
+2027-01-02,city:berlin,Berlin,open-meteo,City estimate,3.2,8.1
+2027-01-02,city:london,London,open-meteo,City estimate,2.1,9.7
+2027-01-02,city:madrid,Madrid,open-meteo,City estimate,6.5,12.9
+2027-01-02,city:paris,Paris,open-meteo,City estimate,3.6,7.6
